@@ -1,0 +1,3 @@
+For the forseeable future - `feedBarber` will be content to only tidy feeds. Feed in - Feed Out
+
+Perhaps, maybe, one day, sometime from now, the barbers could unite and stay under one roof into a call it a `feedSalon` where you can extend feeds - and move from one Barber to another and the Barbers would be able to take you as far as they can, and when they reach the extent of their expertise, each Barber can hand you off to the next Barber who can hopefully take it from there. 
